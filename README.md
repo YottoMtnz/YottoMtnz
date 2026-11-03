@@ -39,6 +39,26 @@
 <tr>
 <td width="50%" valign="top">
 
+### 💰 Cuentas
+Personal finance in the cloud: expenses, fixed bills, debts, goals and US tax estimates — web, Android and Windows.
+Finanzas personales en la nube: gastos, cuentas fijas, deudas, metas e impuestos de EE. UU. — web, Android y Windows.
+
+[**Repository**](https://github.com/YottoMtnz/Cuentas) · [**Website**](https://yottomtnz.github.io/Cuentas/)
+
+</td>
+<td width="50%" valign="top">
+
+### ⚔️ Feudo a Feudo
+Medieval real-time strategy in pure HTML5: 45 levels across 5 worlds.
+Estrategia medieval en tiempo real en HTML5 puro: 45 niveles en 5 mundos.
+
+[**Repository**](https://github.com/YottoMtnz/feudo-a-feudo) · [**Website**](https://yottomtnz.github.io/feudo-a-feudo/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🎮 Fraudio
 A 2D platformer game, designed and built from scratch.
 Juego de plataformas 2D, diseñado y construido desde cero.
@@ -48,6 +68,17 @@ Juego de plataformas 2D, diseñado y construido desde cero.
 </td>
 <td width="50%" valign="top">
 
+### 🎮 Fraudio 2
+The sequel: a 2D platformer with 8 worlds and 3 difficulty levels.
+La secuela: plataformas 2D con 8 mundos y 3 niveles de dificultad.
+
+[**Repository**](https://github.com/YottoMtnz/Fraudio_2) · [**Website**](https://yottomtnz.github.io/Fraudio_2/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🌎 Juan Sin Visa
 A 2D action-adventure platformer with story-driven gameplay.
 Juego de plataformas 2D de acción y aventura con narrativa.
@@ -55,8 +86,26 @@ Juego de plataformas 2D de acción y aventura con narrativa.
 [**Repository**](https://github.com/YottoMtnz/JuanSinVisa) · [**Website**](https://yottomtnz.github.io/JuanSinVisa/)
 
 </td>
+<td width="50%" valign="top">
+
+### 🥔 Simulador de Papa
+A 3D potato simulator for the browser: roll, jump, push pumpkins and question your existence.
+Simulador de papa 3D para el navegador: rueda, salta, empuja calabazas y cuestiona tu existencia.
+
+[**Repository**](https://github.com/YottoMtnz/simulador-de-papa) · [**Website**](https://yottomtnz.github.io/simulador-de-papa/)
+
+</td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### 🐉 Lau
+A virtual pet dragon for Android — care for it, play mini-games and watch it grow. No ads, accounts or purchases.
+Un dragoncito mascota virtual para Android: cuídalo, juega minijuegos y hazlo crecer. Sin anuncios, cuentas ni compras.
+
+[**Repository**](https://github.com/YottoMtnz/lau) · [**Website**](https://YottoMtnz.github.io/lau/)
+
+</td>
 <td width="50%" valign="top">
 
 ### 🎵 F.Crack Player
@@ -66,6 +115,8 @@ Reproductor de audio local para Windows: rápido, simple y directo.
 [**Repository**](https://github.com/YottoMtnz/FCrack_Audio_Player) · [**Website**](https://yottomtnz.github.io/FCrack_Audio_Player/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🌊 Onda Music
@@ -73,6 +124,15 @@ A personal web music player with JSON playlists and Media Session support.
 Reproductor web personal con playlists JSON y soporte de Media Session.
 
 [**Repository**](https://github.com/YottoMtnz/ondaplayer) · [**Website**](https://yottomtnz.github.io/ondaplayer/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔌 Mapa de Apagones
+Live blackout map of Cienfuegos, Cuba, refreshed every 5 minutes.
+Mapa de apagones en vivo de Cienfuegos, Cuba, actualizado cada 5 minutos.
+
+[**Repository**](https://github.com/YottoMtnz/mapa-apagones-cienfuegos) · [**Website**](https://yottomtnz.github.io/mapa-apagones-cienfuegos/)
 
 </td>
 </tr>
