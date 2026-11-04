@@ -39,6 +39,15 @@
 <tr>
 <td width="50%" valign="top">
 
+### ✨ Constela
+Many AIs, zero API keys: one chat with free cloud, local and in-browser models that creates real files and images — web, Android and Windows.
+Muchas IA, ninguna clave: un solo chat con modelos gratis de la nube, locales y en el navegador, que crea archivos e imágenes de verdad — web, Android y Windows.
+
+[**Repository**](https://github.com/YottoMtnz/Constela) · [**Website**](https://yottomtnz.github.io/Constela/)
+
+</td>
+<td width="50%" valign="top">
+
 ### 💰 Cuentas
 Personal finance in the cloud: expenses, fixed bills, debts, goals and US tax estimates — web, Android and Windows.
 Finanzas personales en la nube: gastos, cuentas fijas, deudas, metas e impuestos de EE. UU. — web, Android y Windows.
@@ -46,6 +55,8 @@ Finanzas personales en la nube: gastos, cuentas fijas, deudas, metas e impuestos
 [**Repository**](https://github.com/YottoMtnz/Cuentas) · [**Website**](https://yottomtnz.github.io/Cuentas/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### ⚔️ Feudo a Feudo
@@ -55,8 +66,6 @@ Estrategia medieval en tiempo real en HTML5 puro: 45 niveles en 5 mundos.
 [**Repository**](https://github.com/YottoMtnz/feudo-a-feudo) · [**Website**](https://yottomtnz.github.io/feudo-a-feudo/)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎮 Fraudio
@@ -66,6 +75,8 @@ Juego de plataformas 2D, diseñado y construido desde cero.
 [**Repository**](https://github.com/YottoMtnz/Fraudio) · [**Website**](https://yottomtnz.github.io/Fraudio/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎮 Fraudio 2
@@ -75,8 +86,6 @@ La secuela: plataformas 2D con 8 mundos y 3 niveles de dificultad.
 [**Repository**](https://github.com/YottoMtnz/Fraudio_2) · [**Website**](https://yottomtnz.github.io/Fraudio_2/)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🌎 Juan Sin Visa
@@ -86,6 +95,8 @@ Juego de plataformas 2D de acción y aventura con narrativa.
 [**Repository**](https://github.com/YottoMtnz/JuanSinVisa) · [**Website**](https://yottomtnz.github.io/JuanSinVisa/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🥔 Simulador de Papa
@@ -95,8 +106,6 @@ Simulador de papa 3D para el navegador: rueda, salta, empuja calabazas y cuestio
 [**Repository**](https://github.com/YottoMtnz/simulador-de-papa) · [**Website**](https://yottomtnz.github.io/simulador-de-papa/)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🐉 Lau
@@ -106,6 +115,8 @@ Un dragoncito mascota virtual para Android: cuídalo, juega minijuegos y hazlo c
 [**Repository**](https://github.com/YottoMtnz/lau) · [**Website**](https://YottoMtnz.github.io/lau/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎵 F.Crack Player
@@ -115,8 +126,6 @@ Reproductor de audio local para Windows: rápido, simple y directo.
 [**Repository**](https://github.com/YottoMtnz/FCrack_Audio_Player) · [**Website**](https://yottomtnz.github.io/FCrack_Audio_Player/)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🌊 Onda Music
@@ -126,7 +135,9 @@ Reproductor web personal con playlists JSON y soporte de Media Session.
 [**Repository**](https://github.com/YottoMtnz/ondaplayer) · [**Website**](https://yottomtnz.github.io/ondaplayer/)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" width="100%" valign="top">
 
 ### 🔌 Mapa de Apagones
 Live blackout map of Cienfuegos, Cuba, refreshed every 5 minutes.
