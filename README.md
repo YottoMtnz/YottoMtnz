@@ -19,17 +19,43 @@
 
 ---
 
-## ⭐ Featured project / Proyecto destacado — Fradev OS
+## ⭐ Featured projects / Proyectos destacados
 
-> **Fradev OS 1.0 Stable 2** — a Debian 13-based Linux desktop OS built for development, productivity, compatibility, gaming and local AI assistance with **Fradev AI**.
->
-> **ES** — Sistema operativo Linux de escritorio basado en **Debian 13**, pensado para desarrollo, productividad, compatibilidad, juegos y asistencia local con **Fradev AI**.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🖥️ Fradev OS
+
+**Fradev OS 1.0 Stable 2** — a Debian 13-based Linux desktop OS built for development, productivity, compatibility, gaming and local AI assistance with **Fradev AI**.
+
+**ES** — Sistema operativo Linux de escritorio basado en **Debian 13**, pensado para desarrollo, productividad, compatibilidad, juegos y asistencia local con **Fradev AI**.
 
 <p>
   <a href="https://github.com/YottoMtnz/fradevosupdate"><img src="https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github" alt="Repository"></a>
   <a href="https://yottomtnz.github.io/fradevosupdate/"><img src="https://img.shields.io/badge/Website-Open-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://drive.google.com/uc?export=download&id=1YKA4LaLF0XLBWRFEpcAxmWVcz4KwOHq0"><img src="https://img.shields.io/badge/Download-ISO-7c3aed?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download"></a>
 </p>
+
+</td>
+<td width="50%" valign="top">
+
+### 🫧 Klyo
+
+**Klyo** — private messaging: no phone number, no email, just your nickname. End-to-end encrypted messages, calls and video calls, groups and status — now on Google Play in 178 countries.
+
+**ES** — Mensajería privada: sin número, sin correo, solo tu apodo. Mensajes cifrados de extremo a extremo, llamadas y videollamadas, grupos y estados — ya en Google Play en 178 países.
+
+<p>
+  <a href="https://github.com/YottoMtnz/Klyo"><img src="https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github" alt="Repository"></a>
+  <a href="https://klyo.club"><img src="https://img.shields.io/badge/Website-klyo.club-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://play.google.com/store/apps/details?id=club.klyo.app"><img src="https://img.shields.io/badge/Google_Play-01875f?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play"></a>
+  <a href="https://klyo.club/app"><img src="https://img.shields.io/badge/Open_Klyo-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Klyo"></a>
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -136,17 +162,6 @@ Reproductor web personal con playlists JSON y soporte de Media Session.
 
 </td>
 </tr>
-<tr>
-<td colspan="2" width="100%" valign="top">
-
-### 🔌 Mapa de Apagones
-Live blackout map of Cienfuegos, Cuba, refreshed every 5 minutes.
-Mapa de apagones en vivo de Cienfuegos, Cuba, actualizado cada 5 minutos.
-
-[**Repository**](https://github.com/YottoMtnz/mapa-apagones-cienfuegos) · [**Website**](https://yottomtnz.github.io/mapa-apagones-cienfuegos/)
-
-</td>
-</tr>
 </table>
 
 ---
@@ -186,6 +201,7 @@ Mapa de apagones en vivo de Cienfuegos, Cuba, actualizado cada 5 minutos.
 ## 📫 Connect / Contacto
 
 - 🌐 **Fradev OS** — [website](https://yottomtnz.github.io/fradevosupdate/) · [repository](https://github.com/YottoMtnz/fradevosupdate)
+- 🫧 **Klyo** — [klyo.club](https://klyo.club) · [Google Play](https://play.google.com/store/apps/details?id=club.klyo.app) · [repository](https://github.com/YottoMtnz/Klyo)
 - 💻 **GitHub** — [@YottoMtnz](https://github.com/YottoMtnz)
 
 ---
